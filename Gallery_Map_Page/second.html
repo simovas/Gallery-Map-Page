@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map🗺️</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./stylemap.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.8.0/mapbox-gl.css" rel="stylesheet">
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.8.0/mapbox-gl.js"></script>
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg" style="background-color: #e6d3bd; color: white;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./index.html">Gallery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Photo gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./second.html">Map</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container text-center mt-4">
+        <h1>Map 🗺️</h1>
+    </div>
+
+    <div id="distance-container" class="text-center mt-3">
+        <button id="toggleRoute" class="btn btn-primary"
+            style="background-color: #e6d3bd; color: rgb(41, 41, 41); border: #6b4f3b;">Zobraziť trasu</button>
+        <p id="distance-info" class="mt-2"></p>
+    </div>
+
+    <div id="map"></div>
+
+    
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="galleryModalLabel">Fotogaléria</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Gallery will be injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Full-Quality Photo Modal -->
+    <div class="modal fade" id="fullQualityModal" tabindex="-1" aria-labelledby="fullQualityModalTitle"
+        style="display: none;">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="fullQualityModalTitle">Full Quality Image</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="fullQualityModalBody">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="map.js"></script>
+</body>
+
+</html>

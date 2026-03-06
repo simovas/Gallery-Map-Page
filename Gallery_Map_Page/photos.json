@@ -1,0 +1,125 @@
+{
+  "photos": [
+    {
+      "filename": "konstanz.JPG",
+      "title": "Prestávka pri Bodamsee",
+      "description": "Veľmi zaslúžená prestávka pri Bodámskom jazere v nemeckom meste Konstanz",
+      "datetime": "2024-09-05T17:28:00",
+      "gps_coordinates": {
+        "latitude": 47.66286,
+        "longitude": 9.179079
+      },
+      "path": "./photos/konstanz.JPG"
+    },
+    {
+      "filename": "lindau.jpeg",
+      "title": "Lowedenkmal Lindau",
+      "description": "Dlhodobo chcená fotografia pri výnimočnej Lowedenkmal v malebnom Lindau obývanom len dôchodcami.",
+      "datetime": "2024-09-10T08:30:00",
+      "gps_coordinates": {
+        "latitude": 47.5463,
+        "longitude": 9.6856
+      },
+      "path": "./photos/lindau.JPEG"
+    },
+    {
+      "filename": "bellinzano.jpg",
+      "title": "Chupito bar bellinzona",
+      "description": "Krásna zástavka pri Chupitko disco bare v Bellinzone",
+      "datetime": "2024-09-07T18:01:00",
+      "gps_coordinates": {
+        "latitude": 46.1928,
+        "longitude": 9.0170
+      },
+      "path": "./photos/bellinzano.JPG"
+    },
+    {
+      "filename": "naceste.jpg",
+      "title": "Večera v Oberei Campingu",
+      "description": "Veľmi chutné šunka a syr cestoviny asi 150x za posledných 5 dní, kde nemôže chýbať ikonické toblerone",
+      "datetime": "2024-09-08T21:37:00",
+      "gps_coordinates": {
+        "latitude": 46.66133,
+        "longitude": 7.86465
+      },
+      "path": "./photos/naceste.JPG"
+    },
+    {
+      "filename": "onway.jpg",
+      "title": "Autový tetris vo Vaduzi",
+      "description": "Snaha o pobalenie vecí do auta na rozvoj logického myslenia",
+      "datetime": "2024-09-06T14:28:00",
+      "gps_coordinates": {
+        "latitude": 47.15184,
+        "longitude": 9.51142
+      },
+      "path": "./photos/onway.JPG"
+    },
+    {
+      "filename": "pohranicie.jpg",
+      "title": "Snaha o útek do Švajčiarska cez Vaduz",
+      "description": "Nedalo sa, bolo to pod prísnou kontrolou",
+      "datetime": "2024-09-06T11:15:00",
+      "gps_coordinates": {
+        "latitude": 47.1410,
+        "longitude": 9.5170
+      },
+      "path": "./photos/pohranicie.JPG"
+    },
+    {
+      "filename": "vaduz.jpg",
+      "title": "Spoločná fotka vo Vaduz",
+      "description": "Pozerali sme krásy Vaduzu celý deň, ale trebalo tie najväčšie krásy zaznamenať",
+      "datetime": "2024-09-06T13:21:00",
+      "gps_coordinates": {
+        "latitude": 47.1416,
+        "longitude": 9.5215
+      },
+      "path": "./photos/vaduz.JPG"
+    },
+    {
+      "filename": "zermat1.jpeg",
+      "title": "Gornergrat (Guttenberg) Zermatt",
+      "description": "Keď už sme nevideli Matterhorn tak sme sa aspoň prešli spoločne na prvých prekonaných 3 135mnm.",
+      "datetime": "2024-09-08T12:16:00",
+      "gps_coordinates": {
+        "latitude": 45.9833,
+        "longitude": 7.7847
+      },
+      "path": "./photos/zermat1.JPEG"
+    },
+    {
+      "filename": "zermat2.jpg",
+      "title": "Spoločná večera v Zermatt",
+      "description": "Veľmi nútená fotografia, keďže všetci trpeli hladom od rána, ale v živote sme nejedli lepšie instantné jedlo",
+      "datetime": "2024-09-07T22:17:00",
+      "gps_coordinates": {
+        "latitude": 46.0261,
+        "longitude": 7.7502
+      },
+      "path": "./photos/zermat2.JPG"
+    },
+    {
+      "filename": "zermat3.jpg",
+      "title": "Výhľad na majestátny Matterhorn, Zermatt",
+      "description": "Konečne sa mi splnil sen vidieť kopček z Toblerone čokolády. Bol to zážitok.",
+      "datetime": "2024-09-08T10:08:00",
+      "gps_coordinates": {
+        "latitude": 45.98322,
+        "longitude": 7.76137
+      },
+      "path": "./photos/zermat3.JPG"
+    },
+    {
+      "filename": "thun.jpg",
+      "title": "Mestečko pri Thunsee",
+      "description": "Veľmi krásne Švajčiarske mesto pri Thunsee",
+      "datetime": "2024-09-09T15:46:00",
+      "gps_coordinates": {
+        "latitude": 46.75804,
+        "longitude": 7.628
+      },
+      "path": "./photos/thun.JPG"
+    }
+  ]
+}
